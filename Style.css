@@ -1,0 +1,152 @@
+
+/*random stuff*/
+h1{
+    font-size: 60px;
+    text-align: center;
+    color: rgb(144, 197, 87);
+    text-shadow: 4px 4px 6px rgb(0, 0, 0);
+}
+h2{
+    position: fixed;
+    left: 625px;
+    top: 85px;
+}
+body{
+    background-image: linear-gradient(to left, rgb(151, 190, 110)90%, rgb(146, 144, 144)10%);
+}
+
+hr.line {
+    position: fixed;
+    border: 1px solid black;
+    background-color: black;
+    width: 20px;
+    height: 8000px;
+    left: 138px;
+    top: -20px;
+
+}
+hr.line#line_2 {
+    position: fixed;
+    border: 1px solid black;
+    background-color: black;
+    width: 8000px;
+    height: 5px;
+    left: 138px;
+    top: 242px;
+
+}
+
+p{
+    font-size: 20px;
+    text-align: center;
+    position:fixed;
+    left: 525px;
+    top: 105px;
+
+}
+
+h3{
+    position: absolute;
+    top: 10px;
+    left: 25px;
+    border-color: black;
+    border-style: solid;
+    border-width: 2px;
+    background: linear-gradient(to left, rgb(155, 218, 88)50%, rgb(229, 168, 54)50%);
+
+}
+
+ul{
+    position: absolute;
+    top: 50px;
+    left: 5px;
+}
+
+version{
+    position: absolute;
+    left: 2px;
+    bottom: 5px;
+    font-size: 14px;
+    color: black;
+}
+img[src="git.png"]{
+    position: absolute;
+    top: 65px;
+    left: 20px;
+    width: 20px;
+    height: 20px;
+}
+img[src="yt.png"]{
+    position: absolute;
+    top: 85px;
+    left: 20px;
+    width: 20px;
+    height: 20px;
+}
+p#up_and_coming{
+    position: absolute;
+    top: 212px;
+    left: 685px;
+    font-size: 20px;
+}
+textarea#textarea_1{
+    position: absolute;
+    top: 410px;
+    left: 165px;
+    font-size: 12px;
+    resize: none;
+    border: 4px solid black;
+    background-color: rgb(146, 144, 144);
+    color: rgb(0, 0, 0);
+}
+textarea#textarea_2{
+    position: absolute;
+    top: 410px;
+    left: 624px;
+    font-size: 12px;
+    resize: none;
+    border: 4px solid black;
+    background-color: rgb(146, 144, 144);
+    color: rgb(0, 0, 0);
+}
+textarea#textarea_3{
+    position: absolute;
+    top: 410px;
+    left: 1216px;
+    font-size: 12px;
+    resize: none;
+    border: 4px solid black;
+    background-color: rgb(146, 144, 144);
+    color: rgb(0, 0, 0);
+}
+/*end of mass*/
+
+
+/*start of images*/
+img[src="placeholder.1.png"]{
+    position: absolute;
+    top: 250px;
+    left: 182px;
+    width: 200px;
+    height: 150px;
+    border: 4px solid black;
+}
+img[src="placeholder.2.png"]{
+    position: absolute;
+    top: 250px;
+    left: 640px;
+    width: 200px;
+    height: 150px;
+    border: 4px solid black;
+}
+
+img[src="placeholder.3.png"]{
+    position: absolute;
+    top: 250px;
+    left: 1234px;
+    width: 200px;
+    height: 150px;
+    border: 4px solid black;
+}
+/*end*/
+
